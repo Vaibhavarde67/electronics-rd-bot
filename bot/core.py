@@ -102,6 +102,17 @@ Category: {item['category']}
             {'role':'user','content':prompt}],
             'temperature':0.4, 'response_format': {'type':'json_object'}},
         timeout=90)
+
+    if not r.ok:
+        try:
+            error = r.json().get("error", {})
+            print("OpenAI error:", error.get("message", "Unknown error"))
+            print("Error type:", error.get("type"))
+            print("Error parameter:", error.get("param"))
+            print("Error code:", error.get("code"))
+        except ValueError:
+            print("OpenAI request failed with HTTP", r.status_code)
+    
     r.raise_for_status()
     reply = r.json()['choices'][0]['message']['content']
     result = json.loads(reply)
