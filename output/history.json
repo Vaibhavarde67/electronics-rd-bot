@@ -16,5 +16,21 @@
       "#ElectronicsRD"
     ],
     "headline": "WHAT MAKES A PCB RELIABLE?"
+  },
+  {
+    "story_id": "1f1be77c0e5d1bc9",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "“The AI Assistant understands the topology of the board like a human engineer would.”- Manav Marwah, AutoCuro, India - Electronics For You BUSINESS",
+    "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNTDczaEVaS1VhZlJCek1vcDNDRVBVWldoQ01xWEZlc3ExaHZVRkJmaXRvRVBxUHJPY3ZNc2ZhZ2NmazJCVW4tY1JSU3FsbXM1cnk3U0QxQVNVNkFwWE9kWmFsYW0weDQ1c1ZlU0VYYWZoQUlvWFU4c2Noa2ViaGdjYW5BcmcxMzZaZVJHS250NndnYldPVWNMc3lkWVFodkQ5R1NpenNvb1NCc3QwYllOeUZNVmpCUGNyQ3REWGpVdGdZWEc4dkR4T1RCbEdhSHJ5VEpIYUxwbC1hSVRTWVJZOURzRWIzMlJuT3FqZjFjcUNwOHpLamRuYm11Mmo0VHExclAtai1DRnlILV9GdE5Z?oc=5",
+    "created_at": "2026-11-30T22:52:32.818792+05:30",
+    "status": "draft",
+    "image": "post_20261130_225232_1f1be77c0e5d1bc9.jpg",
+    "caption": "In modern electronics engineering, artificial intelligence is evolving to assist with complex hardware design tasks. According to industry insights from AutoCuro, advanced AI assistants are now being developed to understand the intricate topology of a printed circuit board much like a human engineer would. This capability represents a fascinating intersection of software intelligence and hardware manufacturing, potentially changing how engineers approach layout analysis and circuit verification. As these tools continue to mature within the electronics sector, they offer a glimpse into more collaborative development environments. How do you envision AI tools impacting your PCB layout workflow in the future?",
+    "hashtags": [
+      "ElectronicsRD",
+      "PCBDesign",
+      "Engineering"
+    ],
+    "headline": "AI Board Topology Understanding"
   }
 ]
