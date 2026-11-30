@@ -1,0 +1,16 @@
+{
+  "account": "electronics_rd_",
+  "timezone": "Asia/Kolkata",
+  "language": "English",
+  "approval_mode": "review",
+  "post_categories": {
+    "electronics_and_embedded": 40,
+    "engineering_facts_and_pcb": 30,
+    "india_product_launches": 30
+  },
+  "hashtags_max": 5,
+  "extra_launch_posts_enabled": false,
+  "auto_publish_enabled": false,
+  "posts_per_week_target": 18,
+  "gemini_model": "gemini-2.5-flash-lite"
+}
