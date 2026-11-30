@@ -194,7 +194,22 @@ def instagram_publish(image_url, caption):
         raise RuntimeError('INSTAGRAM_ACCESS_TOKEN or INSTAGRAM_USER_ID missing')
     base = f'https://graph.instagram.com/{os.environ.get("IG_API_VERSION","v25.0")}/{ig_id}'
     create = requests.post(f'{base}/media', data={'image_url':image_url,'caption':caption,'access_token':token},timeout=45)
-    create.raise_for_status()
+    if not create.ok:
+        try:
+            error = create.json().get("error", {})
+    
+            print("Instagram API Error:")
+            print("HTTP Status:", create.status_code)
+            print("Message:", str(error.get("message", "Unknown"))[:500])
+            print("Error Type:", error.get("type"))
+            print("Error Code:", error.get("code"))
+            print("Error Subcode:", error.get("error_subcode"))
+    
+        except ValueError:
+            print("Instagram API returned HTTP", create.status_code)
+
+        raise RuntimeError("Instagram media creation failed")
+
     container_id = create.json()['id']
     # Meta may need time to fetch and process the public image.
     import time
