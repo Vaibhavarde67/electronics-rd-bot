@@ -192,7 +192,7 @@ def instagram_publish(image_url, caption):
     ig_id = os.environ.get('INSTAGRAM_USER_ID')
     if not token or not ig_id:
         raise RuntimeError('INSTAGRAM_ACCESS_TOKEN or INSTAGRAM_USER_ID missing')
-    base = f'https://graph.instagram.com/{os.environ.get("IG_API_VERSION","v25.0")}/{ig_id}'
+    base = f'https://graph.facebook.com/{os.environ.get("IG_API_VERSION","v25.0")}/{ig_id}'
     create = requests.post(f'{base}/media', data={'image_url':image_url,'caption':caption,'access_token':token},timeout=45)
     if not create.ok:
         try:
@@ -214,7 +214,7 @@ def instagram_publish(image_url, caption):
     # Meta may need time to fetch and process the public image.
     import time
     for _ in range(12):
-        check = requests.get(f'https://graph.instagram.com/{os.environ.get("IG_API_VERSION","v25.0")}/{container_id}',
+        check = requests.get(f'https://graph.facebook.com/{os.environ.get("IG_API_VERSION","v25.0")}/{container_id}',
             params={'fields':'status_code','access_token':token},timeout=20)
         check.raise_for_status()
         status = check.json().get('status_code')
