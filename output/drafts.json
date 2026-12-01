@@ -5,7 +5,7 @@
     "source_title": "PCB design evergreen educational demonstration",
     "source_url": "https://example.org/demo-only",
     "created_at": "2026-11-29T21:44:38.102271+05:30",
-    "status": "approved",
+    "status": "published",
     "image": "post_20261129_214438_d29a6b818c673dcf.jpg",
     "caption": "Good PCB design is more than connecting nets. Return paths, decoupling, and routing decisions all affect reliability. Which layout issue have you seen most often?",
     "hashtags": [
@@ -15,7 +15,9 @@
       "#HardwareDesign",
       "#ElectronicsRD"
     ],
-    "headline": "WHAT MAKES A PCB RELIABLE?"
+    "headline": "WHAT MAKES A PCB RELIABLE?",
+    "published_at": "2026-12-01T22:03:50.037497+05:30",
+    "media_id": "17872812252662908"
   },
   {
     "story_id": "1f1be77c0e5d1bc9",
