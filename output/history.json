@@ -88,5 +88,23 @@
       "hardware"
     ],
     "headline": "Understanding FeRAM Technology"
+  },
+  {
+    "story_id": "3285ab5803bc3ec0",
+    "category": "electronics_and_embedded",
+    "source_title": "RISC-V Architecture: Why Open-Source Chip Design Is Gaining Attention in India's Electronics Industry - TimesTech",
+    "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb0txcThaVVZtZmhldWhqdldtTVVCV2ZxVHI3R1RaN1Y1aTgzN3NwT0hxbEFjVnI4S3J2cTBtSWRuMUtHbHoybkpITnh2TVdYZjJFa2E5cWotdFVycGhLR0J3d0xrR3JMclhIRFhiYTdLcG1iRWVHNEZQdFo3aHE5QXJSQ0k2Xzd5WHg4SlNSVC1sX1ZpUW1CbVgtX2R6cEVsbFFfd2F0TnFQZU1kT0VwRFNRbmtJNmw3ZWFOcTd3?oc=5",
+    "created_at": "2026-12-03T07:11:46.863918+05:30",
+    "status": "draft",
+    "image": "post_20261203_071146_3285ab5803bc3ec0.jpg",
+    "caption": "Open-source hardware is changing how the world approaches processor development. The RISC-V architecture offers a flexible, royalty-free alternative to traditional proprietary designs, catching the eye of engineers and innovators globally. In India's expanding electronics sector, this open model is gaining significant attention as a pathway to foster local semiconductor innovation and custom chip development without licensing bottlenecks. Understanding this shift is essential for anyone following modern embedded systems and hardware engineering trends. How do you see open-source hardware impacting the future of custom silicon design?",
+    "hashtags": [
+      "RISCV",
+      "Semiconductors",
+      "ChipDesign",
+      "ElectronicsEngineering",
+      "OpenSourceHardware"
+    ],
+    "headline": "The Rise of RISC-V"
   }
 ]
