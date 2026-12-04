@@ -124,5 +124,22 @@
       "Engineering"
     ],
     "headline": "70 Years of TI in Europe"
+  },
+  {
+    "story_id": "4e5bc7369ffe4d8c",
+    "category": "electronics_and_embedded",
+    "source_title": "OpenMV Launches LiDAR Camera Module for N6 Board - Wisevoter",
+    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOFhMX0Y2YU13WlJHSGFmcVMwUGlfdTFmbU5udm1BSnBLMmRKY3ZOQ0ZSeVMtWk91a2JrakJqQkotbXJ5TVM0UGNuakt1MF96VkZ0WElGQkRiN2p5Zk5qenI1Wmh3cjJlZHlXZGp1VXFGN00tcFhKS1YyNHVDRTROS25JY0d5XzFYS0E?oc=5",
+    "created_at": "2026-12-04T09:26:26.739336+05:30",
+    "status": "draft",
+    "image": "post_20261204_092626_4e5bc7369ffe4d8c.jpg",
+    "caption": "Embedded vision projects just got a new hardware option. OpenMV has officially launched a dedicated LiDAR camera module specifically designed to integrate with the N6 board. This addition aims to bring advanced depth sensing and distance measurement capabilities to compact microcontroller setups, bridging the gap between standard optical cameras and spatial awareness tools. As embedded systems continue to evolve, modular expansions like this make it easier to prototype complex sensing applications without building custom interface boards from scratch. How would you utilize integrated LiDAR in your next embedded project?",
+    "hashtags": [
+      "#EmbeddedSystems",
+      "#OpenMV",
+      "#Microcontrollers",
+      "#HardwareDesign"
+    ],
+    "headline": "OpenMV LiDAR Module for N6"
   }
 ]
