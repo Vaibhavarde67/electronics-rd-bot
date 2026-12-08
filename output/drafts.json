@@ -282,5 +282,23 @@
       "Electronics"
     ],
     "headline": "Industrial Computing Explained"
+  },
+  {
+    "story_id": "69136cb8bd7da139",
+    "category": "electronics_and_embedded",
+    "source_title": "Top Telecom Electronics Companies Powering 5G, Open RAN, 6G and Satellite Broadband Networks - TelecomLead",
+    "source_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSFhhcDREMmViVE8zczBXeEdJaDlKV3JObV9aY18tSk9QeXZYQ09sSFhTdk8zZl85TEE0ZVZfZGt3eUpraXo3TThySUZhaVNsc0hBa3A1Z0pZZHZ4dUYwTU0tNWwxZjZ1QXdFSGduLTV4MlN6SGtqVGpXaDZFWjNTeTNwdUIxUGRXLWtRZEFPb256M0tNLTc3Q2t6a0djcXp0RmN1RHF5WlJvV3hIN0l5Ukp3cjVfM3dQVld2djlaM2NINHF6T05hdWtTLS1uUdIB1gFBVV95cUxNWVJtdWtBbWtfd2U5c2NYMHVFdnJhYW1reVVNOFFHOWc2ZVF2SEUyOENTVWdzc2JsZENpNXhqTmdZaWpLaVAya3BBem5USFN5Mm9QMXNNbG1mWnZpTGUtaE9ISVRWTHpUZGRoTWlUdHozTXZYTXc1Mi1PNlB6ZUdJbVNsa1BoNlhSZjJ0bkppLXkxNDRuc1RjcHJZeU1IT2R4SFFnYXJQOGJKcl90bHE5NktBZ1NhU2JqemRmeVJfdlZqM1RNMjh6Qlp4OEdUTXlMelZGNDh3?oc=5",
+    "created_at": "2026-12-08T08:37:27.907030+05:30",
+    "status": "pending",
+    "image": "post_20261208_083727_69136cb8bd7da139.jpg",
+    "caption": "The backbone of global connectivity relies heavily on advanced telecom electronics. From enabling high-speed 5G networks to supporting flexible Open RAN architectures, specialized hardware is constantly evolving. These same foundational systems are paving the way for upcoming 6G standards and robust satellite broadband networks, shaping how data travels across the globe. Which networking technology do you think will impact daily infrastructure the most?",
+    "hashtags": [
+      "TelecomElectronics",
+      "5GNetwork",
+      "OpenRAN",
+      "SatelliteBroadband",
+      "EmbeddedSystems"
+    ],
+    "headline": "Powering Modern Telecom Networks"
   }
 ]
