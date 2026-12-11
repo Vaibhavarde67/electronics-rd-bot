@@ -353,5 +353,23 @@
       "TechIndustry"
     ],
     "headline": "Fidus Acquires Freedom CAD"
+  },
+  {
+    "story_id": "05c55c555f53a402",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Electronics Design for Supply Chain Resilience — Webinar with Banyan.eco - Elektor Magazine",
+    "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmdqR20yS2Q1V09ScnNoM2FOM2I0Njhwdy1Ub1A0U2pvSC0zT0k0cUdncHpxQnRSNFVIMGgxY0ptczlwN3pseVg2ZjlLemdhTzFwQVJFZFY2Wk13Y0lMMU5VVnNZV2IwbHdtMThsc1hkWkw2STE0dG1qODdXOGlYMkxYSXNsdw?oc=5",
+    "created_at": "2026-12-11T12:15:05.699508+05:30",
+    "status": "draft",
+    "image": "post_20261211_121505_05c55c555f53a402.jpg",
+    "caption": "Building resilient electronics requires looking beyond the schematic and considering supply chain stability from day one. Strategic design choices help engineering teams mitigate component shortages and manufacturing disruptions. Elektor Magazine recently highlighted this crucial topic in a webinar featuring Banyan.eco, focusing on how proactive planning protects your product lifecycle. Designing for availability is just as important as designing for performance in today's electronics industry. How does your team currently account for supply chain risks during the initial design phase?",
+    "hashtags": [
+      "ElectronicsDesign",
+      "SupplyChain",
+      "Engineering",
+      "PCBDesign",
+      "Elektor"
+    ],
+    "headline": "Supply Chain Resilience in Design"
   }
 ]
