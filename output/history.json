@@ -388,5 +388,23 @@
       "HardwareEngineering"
     ],
     "headline": "Fidus Acquires Freedom CAD"
+  },
+  {
+    "story_id": "ee3d834e9a484ee6",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "PCB Design Mistakes That Design Rule Checks Can Miss - Elektor Magazine",
+    "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HT1ZCYzZQUjEtbmZ3WWszbTVSNkVMVlhadFJlQlJ6OEVVNVI5U2xDZDhVM0JlSGo0eXF0Wi1aVEppbUpHTWpyaGNlLWhQZ1BhRmw2eVduaVRxX3VGeXVIa19ibTllOE0?oc=5",
+    "created_at": "2026-12-12T12:11:54.376253+05:30",
+    "status": "draft",
+    "image": "post_20261212_121154_ee3d834e9a484ee6.jpg",
+    "caption": "Design Rule Checks are essential for catching standard layout errors, but they are not foolproof. Automated tools only flag violations based on pre-programmed parameters, meaning subtle signal integrity issues, thermal challenges, and logical layout flaws can easily slip through the cracks. Relying solely on software automation can lead to unexpected failures during fabrication. To ensure maximum reliability, engineers must combine automated verification with thorough manual inspections and peer reviews. What is your go-to strategy for catching elusive layout bugs before sending your boards to production?",
+    "hashtags": [
+      "PCBDays",
+      "Engineering",
+      "HardwareDesign",
+      "Elektor",
+      "PCBDesign"
+    ],
+    "headline": "Beyond DRC: Hidden PCB Flaws"
   }
 ]
