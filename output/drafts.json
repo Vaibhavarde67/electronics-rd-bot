@@ -406,5 +406,23 @@
       "TechAcquisition"
     ],
     "headline": "Fidus Systems Acquires Freedom CAD"
+  },
+  {
+    "story_id": "d09559f4083dcb9c",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "ESA's new dimension in printed circuit design - ESA",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOLWpRWU1VWGZ0ODk0NlZUXzBfakg2LXpqZWVkbmxrYk82VlBoOUNOQU1NODhGZVhyTXJ1dGRtOGZPZUxnRjNweXEwQ2xKQ0NNVmY4TmJXOHNfeXloTGJxYjJuOWRvUUFkWmY2cmI0U1l0bTBMTkZROGo2MGxVTEs2VmpFQQ?oc=5",
+    "created_at": "2026-12-13T04:17:39.705439+05:30",
+    "status": "pending",
+    "image": "post_20261213_041739_d09559f4083dcb9c.jpg",
+    "caption": "Printed circuit board design continues to evolve as engineers tackle new physical and architectural challenges in modern electronics. Developing sophisticated circuit layouts requires a deep understanding of multilayer routing, component placement, and signal integrity. As technology progresses, the methods used to map out these critical hardware foundations must also adapt to meet higher performance demands. What printed circuit design challenge are you currently working on in your projects?",
+    "hashtags": [
+      "#PCBDesign",
+      "#ElectronicsEngineering",
+      "#HardwareDesign",
+      "#PrintedCircuit",
+      "#Engineering"
+    ],
+    "headline": "New Dimension in PCB Design"
   }
 ]
