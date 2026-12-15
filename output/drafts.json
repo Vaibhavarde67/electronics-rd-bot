@@ -511,5 +511,22 @@
       "engineeringeducation"
     ],
     "headline": "Lab Automation & Digitalization"
+  },
+  {
+    "story_id": "4bbc61fc0dd0ce82",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Machine design in the age of AI: what packaging OEMs need to know - Design World",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOWVGQUplMXZtU1ZBeFdsZ1VSU2IwOTZPdVNXS3lYQUo3VVhPSXEwRUZrQnY5bUJORHdpY255cUpzbHBzcmxCeVA3aXlCRU5IWS1ydTJFSlJHUDhkNGpHU29TYWptQ29aR2dZQlhUMVMtSEM1QUJEVWRpdHlPWFZ5MlRxNFpvUWd4X0lKdk5xZ3FXS3VXT0wxQ1VscHk3am1T?oc=5",
+    "created_at": "2026-12-16T04:12:04.585337+05:30",
+    "status": "pending",
+    "image": "post_20261216_041204_4bbc61fc0dd0ce82.jpg",
+    "caption": "The integration of artificial intelligence is fundamentally changing how engineering teams approach machine design. For packaging OEMs, understanding these shifting technological demands is crucial for future development and system efficiency. As computational tools evolve, designers must adapt their workflows to meet modern industry standards. How is your engineering team incorporating AI tools into your current machine design workflows?",
+    "hashtags": [
+      "MachineDesign",
+      "PackagingOEM",
+      "ArtificialIntelligence",
+      "Engineering"
+    ],
+    "headline": "Machine Design in the Age of AI"
   }
 ]
