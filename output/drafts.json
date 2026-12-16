@@ -528,5 +528,22 @@
       "Engineering"
     ],
     "headline": "Machine Design in the Age of AI"
+  },
+  {
+    "story_id": "ddb44d6b1b192a91",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Wurth's Power Busbars Rise from the PCB to Carry Higher Currents - Electronic Design",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTG9SRzNOdmdxV1prTmwxdFhGdXhKZGo4OWZGdG5yQWo4bmhtOTdFNzRycTRVampBS0ZGUndOUzBnRXliMi0xbXp3OWVIbnhadE0tb3lGdDF1RGlEajFvVGtTTDJEdzI0akJrQUtFem9wT21wWGdUazBXOUMzSU8ySWlmUFp3enBwWXJVelN0RHp0Wmhsa1BwMWpEWEwtcmQ0ZGpIRmdjNXZXTm1BbWIyRnVlOGxRaHlESEc3Rkk4OHFuWWFPb05nb2xRV1pBazFDZnNtX3MwUnlWZ2hTT2ZuWEh0WEU?oc=5",
+    "created_at": "2026-12-16T12:14:53.942595+05:30",
+    "status": "pending",
+    "image": "post_20261216_121453_ddb44d6b1b192a91.jpg",
+    "caption": "Managing high current distribution on a standard printed circuit board can be a significant engineering challenge. Traditional traces often struggle with heavy electrical loads, which is why alternative components like power busbars are utilized. By rising directly from the board surface, busbars provide an efficient pathway to carry higher currents safely and reliably. This approach helps optimize thermal management and overall circuit performance in demanding electrical applications without relying on standard trace expansions. How does your current design handle heavy power distribution?",
+    "hashtags": [
+      "PCBDesign",
+      "PowerElectronics",
+      "ElectricalEngineering",
+      "Engineering"
+    ],
+    "headline": "Power Busbars in PCB Design"
   }
 ]
