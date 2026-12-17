@@ -579,5 +579,22 @@
       "Engineering"
     ],
     "headline": "Fidus Acquires Freedom CAD"
+  },
+  {
+    "story_id": "3c31778f774815bd",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Introducing GPT‑6.3 Astra - OpenAI",
+    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5",
+    "created_at": "2026-12-18T00:05:13.258864+05:30",
+    "status": "pending",
+    "image": "post_20261218_000513_3c31778f774815bd.jpg",
+    "caption": "OpenAI has officially introduced GPT-6.3 Astra, marking another step forward in the evolution of advanced artificial intelligence models. As engineering teams continue to push the boundaries of scale and processing capability, new iterations like this highlight the rapid pace of development in the AI sector. How do you think advancements in these large language models will impact software engineering workflows in the near future?",
+    "hashtags": [
+      "OpenAI",
+      "ArtificialIntelligence",
+      "TechNews",
+      "MachineLearning"
+    ],
+    "headline": "OpenAI Unveils GPT-6.3 Astra"
   }
 ]
