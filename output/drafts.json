@@ -596,5 +596,22 @@
       "MachineLearning"
     ],
     "headline": "OpenAI Unveils GPT-6.3 Astra"
+  },
+  {
+    "story_id": "c1157aae89cd05ae",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "KU's IoT trains 40 faculty members in PCB design, fabrication - Greater Kashmir",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUtlUUEzWFpsNTkxd3l4QXRuX3JuU2NmdTFXanFudDNwV0c5NFJnMXc4V3pSVGlib09NdXVZTVFlMWxhYkJUSFFsb2xxNnpSNS1fWXl6YVBkWmp6RnhubmI0V1B0ODNZRXZmTmM2dkdRY25XOWVwSmpIQWs3STg3RDd2RnUyQUdMMmRKZ2hrN2NvMUVOeHNyekVoUjJLMkxHeUJtYWEzR0ZyVFnSAbABQVVfeXFMT0g0NXJ5QzZGeGVuZFFiMkJmbFJwU041RUY3LXJjMVZweGpvek8yUE5WYmVKb1lvM2NqdmtIaGdudDBZX01wazhHZ1RYRjg1R1cxY3lYc18wRmFKSi1ULVJEeU1YOHNaSzM0N2lCUlBIcUdmck8xUVctdk80TU5pY3FiRWZ4dGgzQnVuNFNwNDFuNnJuVG5sTXdQMTBwV1pGMUloNXpWMUpNdjBxZkhFNEE?oc=5",
+    "created_at": "2026-12-18T14:42:27.696039+05:30",
+    "status": "pending",
+    "image": "post_20261218_144227_c1157aae89cd05ae.jpg",
+    "caption": "Printed Circuit Boards are the foundation of modern electronics, connecting every component in a circuit. Recently, KU's IoT initiative trained 40 faculty members in PCB design and fabrication. Upskilling educators directly impacts how future engineers learn hardware development, bridging the gap between theoretical knowledge and practical manufacturing. Understanding how to lay out traces, design schematics, and fabricate boards is a core competency for anyone building advanced IoT devices and embedded systems today. How important do you think practical hardware design is in modern engineering curricula?",
+    "hashtags": [
+      "PCBDesign",
+      "ElectronicsEngineering",
+      "IoT",
+      "HardwareDesign"
+    ],
+    "headline": "Mastering PCB Design & Fabrication"
   }
 ]
