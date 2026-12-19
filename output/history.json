@@ -667,5 +667,22 @@
       "Software"
     ],
     "headline": "Renesas Acquires Aras"
+  },
+  {
+    "story_id": "f1e85eb989ff9dfc",
+    "category": "electronics_and_embedded",
+    "source_title": "Agentic AI cuts Renesas semiconductor engineering effort by 94% in Cadence evaluation - IOT Insider",
+    "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa1hlblpQSzItUHdLaFd3ZWZIMlQwUWN3NXBzbGFNYlpKc1JhQ0l6NWd2N001VlZFVHF3cEpzVlliY0lIY29abWQ4clVxWTBuVkxtdi04WktGaUhDczl6aVVtZWs2Rkh5Qm5hWUV2bE9HQXQ3dHdfaE1WZGlxMUhqUUptcEsySUU0dERwOGY0bGI5eEFnVGRWa0lldWZwejVUWTFMQ3hPUk5JaVZjc3k3c1M0Z3EtX0FJZ2JGdlZHY1Y3OWJm?oc=5",
+    "created_at": "2026-12-19T23:17:10.723161+05:30",
+    "status": "draft",
+    "image": "post_20261219_231710_f1e85eb989ff9dfc.jpg",
+    "caption": "The integration of artificial intelligence into hardware development is moving faster than ever. A recent evaluation involving Renesas and Cadence demonstrated how agentic AI systems can dramatically cut down semiconductor engineering effort. By automating complex workflows and decision-making processes, these advanced tools help engineering teams focus on higher-level innovation rather than repetitive tasks. As design complexity grows, leveraging intelligent automation is becoming essential for modern electronics development. How do you see AI changing your engineering workflow in the coming years?",
+    "hashtags": [
+      "#AgenticAI",
+      "#Semiconductors",
+      "#ChipDesign",
+      "#Engineering"
+    ],
+    "headline": "Agentic AI in Chip Design"
   }
 ]
