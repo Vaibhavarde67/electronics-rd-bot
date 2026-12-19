@@ -649,5 +649,23 @@
       "TwoWheelers"
     ],
     "headline": "Hero Bikes In 2027"
+  },
+  {
+    "story_id": "e27caea7a39b5523",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Renesas Aras acquisition takes chipmaker into PLM software - eeNews Europe",
+    "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ydzRDQlRlWEdBa195SDUxQ0Q5OE5jT3hpczExR1Vtc1dET1FFTnMyUFIyRkI1UHV2bEI1dWJNeUVJSG5oTUZaM1NnZkNTTGpWeHpOUFBIY0NPVUY2c3BwMXdjMlVaQ1h6WGgyYkNR?oc=5",
+    "created_at": "2026-12-19T21:03:40.285856+05:30",
+    "status": "draft",
+    "image": "post_20261219_210340_e27caea7a39b5523.jpg",
+    "caption": "In a major industry move, Renesas has announced its acquisition of Aras, marking a strategic expansion for the chipmaker into Product Lifecycle Management (PLM) software. This integration connects semiconductor design closer to enterprise-level product development workflows, bridging a crucial gap in modern hardware-software engineering. As silicon and software become increasingly intertwined, tools that manage the entire lifecycle of a product are more vital than ever for engineering teams. How do you think software integration will change hardware design workflows?",
+    "hashtags": [
+      "Renesas",
+      "PLM",
+      "Engineering",
+      "Semiconductors",
+      "Software"
+    ],
+    "headline": "Renesas Acquires Aras"
   }
 ]
