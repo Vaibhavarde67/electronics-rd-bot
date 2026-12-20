@@ -666,5 +666,22 @@
       "#Engineering"
     ],
     "headline": "Agentic AI in Chip Design"
+  },
+  {
+    "story_id": "3be13e135e3777ea",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Renesas to Acquire PLM Firm Aras for $2.25 Billion - Design News",
+    "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY0tFbDlBZVR6VF9jOUpiU1BXZTZZbzZ6eklzRzJaeUt2RUJTMVJLNmpuS1Fibk1JUUdUd2p5cmVQX3lDaWVfUGhyMm9TU2tYRk9USFFuWUZ6ekhRczVmQzMzNE4ycHJtdG40aUU1TnRiZUpzV0VZamtMRG1WNzlZczFQLTJEZEJ3MGx4RUxtbVRVWUhKSi1fSy1TVQ?oc=5",
+    "created_at": "2026-12-20T14:32:01.360687+05:30",
+    "status": "pending",
+    "image": "post_20261220_143201_3be13e135e3777ea.jpg",
+    "caption": "In a major industry move, Renesas has announced plans to acquire Product Lifecycle Management firm Aras. This strategic acquisition connects semiconductor manufacturing expertise with enterprise software designed to manage complex product data from concept to retirement. Integrating PLM solutions directly into electronic component development can streamline workflows, improve cross-discipline collaboration, and accelerate time-to-market for complex embedded systems. As hardware and software design become increasingly intertwined, partnerships and acquisitions like this highlight where the engineering industry is heading. How do you think combining PLM software with silicon manufacturing will impact future electronics development?",
+    "hashtags": [
+      "electronics_rd",
+      "engineering",
+      "semiconductors",
+      "embeddedsystems"
+    ],
+    "headline": "Renesas Acquires Aras for $2.25B"
   }
 ]
