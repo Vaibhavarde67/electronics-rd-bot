@@ -789,5 +789,23 @@
       "TechResearch"
     ],
     "headline": "Autonomous Agents in PCB Design"
+  },
+  {
+    "story_id": "b34529fcfef601a1",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Renesas buys Aras for $2.25bn - Electronics Weekly",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNlBpR2Q2QTliNC1rT2gxaVhWNUdLWXZkVEd4UmJ2ODJ6V21lbnVudVI2T0NWd3h1RU0tNUl2Q3FKOXk5MnZqOUVBSkdaY21PM1Y0UThna3hkZEVwZTZKUWVTcjZsRmpaa1pfdWZOS3lIZ0xiaXpETC1LQ3ppQTdKV3YxcGNRZTVoR0xCd01R?oc=5",
+    "created_at": "2026-12-23T15:07:11.280642+05:30",
+    "status": "draft",
+    "image": "post_20261223_150711_b34529fcfef601a1.jpg",
+    "caption": "Big business moves continue to shape the electronics and engineering sectors. Semiconductor giant Renesas has officially acquired Aras in a transaction valued at $2.25 billion. Strategic buyouts like this often reshape how software, supply chain management, and hardware development intersect across the industry. Corporate consolidation can streamline workflows, but it also shifts the competitive landscape for engineering toolchains. How do you think large-scale acquisitions like this impact enterprise engineering workflows and software accessibility?",
+    "hashtags": [
+      "Renesas",
+      "Aras",
+      "ElectronicsWeekly",
+      "EngineeringNews",
+      "TechIndustry"
+    ],
+    "headline": "Renesas Acquires Aras"
   }
 ]
