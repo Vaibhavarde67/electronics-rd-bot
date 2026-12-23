@@ -807,5 +807,23 @@
       "TechIndustry"
     ],
     "headline": "Renesas Acquires Aras"
+  },
+  {
+    "story_id": "93ca0030375ae8b7",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Renesas to Acquire Aras for $2.25B to Expand Product Lifecycle Software Business - EE Times Asia",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM0c4THVfMUhkX016RlVsUGI3ZzR1c2JkekwtMldLbFMySEU4UlVyZEZxV2psRkJHMDltdGJQVE1KYWFWMEZhaUdOZUtGQ29OT1Rjc3J2SG5Camd0amM0TzJaZUF6cXpYTnlYaGk4enJrdXY2dkJFakJqMjNac1dWbW5rY0VFSDlsR1FielZONDhVdFJldHFWSnhNTDNMcDlGX1RxZ2xqRQ?oc=5",
+    "created_at": "2026-12-24T01:11:05.543971+05:30",
+    "status": "draft",
+    "image": "post_20261224_011105_93ca0030375ae8b7.jpg",
+    "caption": "Product Lifecycle Management (PLM) software is a critical tool for modern engineering organizations. It helps teams track complex data, manage revisions, and streamline development workflows from initial concept all the way through manufacturing and maintenance. By centralizing documentation, engineers can reduce errors and improve cross-functional collaboration. How does your team currently manage your design data and project lifecycles?",
+    "hashtags": [
+      "electronicsrd",
+      "engineering",
+      "software",
+      "design",
+      "manufacturing"
+    ],
+    "headline": "Understanding Product Lifecycle Software"
   }
 ]
