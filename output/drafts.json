@@ -807,5 +807,23 @@
       "manufacturing"
     ],
     "headline": "Understanding Product Lifecycle Software"
+  },
+  {
+    "story_id": "066a25dec964f7cd",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Renesas Buys PLM Firm Aras for $2.25B After Altium Deal - EE Times",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa2N6NnR3Mk9SOC1POWJvY3cyV0padVJDN2dSY2ZWY1ZockdzWDVOWDliam52M19tZ0lYMW9OUk5kTm1TSGhkMV9GYU5ZOWFuX1ZNQTlVUWdFaHRVNk8wTzFpb2RvVWsxS2stUTVjLU9ENjljVHlfRUJ6REd0RjF5cy1vamJJLVRPOXdET2x1M2d1UQ?oc=5",
+    "created_at": "2026-12-24T15:23:23.321540+05:30",
+    "status": "pending",
+    "image": "post_20261224_152323_066a25dec964f7cd.jpg",
+    "caption": "The semiconductor industry is seeing major consolidation. Renesas has announced the acquisition of product lifecycle management firm Aras for $2.25 billion. This strategic move comes shortly after their major deal with Altium, signaling a push toward more integrated engineering and lifecycle management ecosystems for hardware developers. How will these expanding portfolios impact your daily PCB design workflow? Let us know in the comments below!",
+    "hashtags": [
+      "Renesas",
+      "Aras",
+      "Altium",
+      "PLM",
+      "ElectronicsEngineering"
+    ],
+    "headline": "Renesas Acquires Aras for $2.25B"
   }
 ]
