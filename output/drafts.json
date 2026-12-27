@@ -932,5 +932,22 @@
       "ElectronicsRD"
     ],
     "headline": "Renesas to Acquire Aras"
+  },
+  {
+    "story_id": "e7db685ef79d0f68",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "Creating a Pulse Oximeter: Utilizing the Cloud to Prototype in EAGLE and Fusion 360 - Autodesk",
+    "source_url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQQlpmWlFlX0k4M1hJR1o2bXpGVWhrenpfcXNoMU5tUmh6eHhMdFAycG1TbHZOVkNRNDVGQ0kwOFlGbi13VGt4b3BQR3VSa2ZHV2lRY2Y4NU5uOTF1b1RJcl9jOHAwTmZENnZXM2tVRllPbi1BS3lsMVdUd3QwZVZHODVQcTRwSGJFRVZhZFhpaUJ1MWlxekkxemFwZnN3ekNJYkZLWGNtZEdkOWdkQXJmZXotb0UxOTY2VXZrNkwwOXd1eGFweUwyeWVpdXg4YzhMcFd1Y0FGVEVzNnhydHh5X0xReU1BZ2hBRFNXQWs0X0NUdkFvQWQ1cm9USm1WNlF1azlDTGYwWk4ycVBDdmFMX1hsTC1FcFZWNkNIbERCVGh2MEtTUndXdERvUG4zV0hydVZUZTRLRlJhalJHc1hVb1h5XzVnYWNyejdpWlVBa25WUmhQcmlRSDJTM0tELVVZZXNyZ21GQ0RLakhtZ2gtMDhaSjhHSzlVdlA0V3J5UTJuZUpYRkpINw?oc=5",
+    "created_at": "2026-12-27T15:21:52.325841+05:30",
+    "status": "pending",
+    "image": "post_20261227_152152_e7db685ef79d0f68.jpg",
+    "caption": "Designing medical electronics requires precision and seamless integration between schematics and physical enclosures. By utilizing cloud-connected prototyping tools, engineers can streamline the workflow from initial schematic capture to 3D modeling. This approach helps bridge the gap between electronic circuit layouts and mechanical design, making the development process of devices like pulse oximeters more cohesive. Have you tried integrating your PCB workflows with cloud-based CAD tools yet?",
+    "hashtags": [
+      "electronicsrd",
+      "pcbdesign",
+      "fusion360",
+      "hardwareengineering"
+    ],
+    "headline": "Prototyping Medical Tech"
   }
 ]
