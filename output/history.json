@@ -1021,5 +1021,23 @@
       "engineering"
     ],
     "headline": "Meet 'Vibe Hardware'"
+  },
+  {
+    "story_id": "5de1902639ef7038",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "OpenAI Unveils New AI \"GPT-Ada,\" Outperforming Flagship Model in CPU Design and Robot Control - BigGo Finance",
+    "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14TjYtb1N3OExIT1VtWU5PLWNsMERTTERYODBjUXlIS1lrbzQwemFvSDB4MkpnYVFKa1FGeHE0ZVBTQlQ4VWlQLTNGY3VUcW5NMlhtZjZvdjhqemN6VlVhcm1UMV96UXZHQWFqaUVUcEx5QTlfaVE?oc=5",
+    "created_at": "2026-12-28T16:24:36.177739+05:30",
+    "status": "draft",
+    "image": "post_20261228_162436_5de1902639ef7038.jpg",
+    "caption": "OpenAI has officially announced 'GPT-Ada,' a new artificial intelligence model designed to push the boundaries of technical engineering. According to recent reports, this specialized model outperforms existing flagship architectures in critical domains such as CPU design and robotic control systems. While standard language models focus heavily on text generation, models like GPT-Ada highlight the expanding role of AI in hardware development, automated engineering workflows, and advanced machinery coordination. As artificial intelligence continues to evolve, its application in physical engineering and computational design is becoming increasingly prominent across the tech industry. How do you think AI-assisted hardware design will impact future engineering workflows?",
+    "hashtags": [
+      "electronicsrd",
+      "artificialintelligence",
+      "cpudesign",
+      "robotics",
+      "engineering"
+    ],
+    "headline": "OpenAI Unveils New AI \"GPT-Ada\""
   }
 ]
