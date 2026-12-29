@@ -1037,5 +1037,23 @@
       "EngineeringEducation"
     ],
     "headline": "Learning PCB Soldering"
+  },
+  {
+    "story_id": "97420a61f61aec49",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows - alphaXiv",
+    "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBzVFdEQkE5X2phRC1DY2lPLVBlSVZxbVhidURWTXpzWFdCdTAyaDRtb3JNU3dYWHBueFNSMzBRaFNlVkxHZzYyaFV4YWlQZnlz?oc=5",
+    "created_at": "2026-12-29T15:59:03.689286+05:30",
+    "status": "pending",
+    "image": "post_20261229_155903_97420a61f61aec49.jpg",
+    "caption": "The evaluation of artificial intelligence is moving beyond simple text and images into complex professional domains. A new approach called CADFlow explores how multimodal agents handle demanding productivity tasks using professional Computer-Aided Design workflows. As AI tools become more integrated into engineering environments, rigorous testing frameworks are essential to measure their actual capability in technical settings. Understanding these benchmarks helps engineers and developers see where automation is heading in design and drafting workflows. How might automated CAD agents change your daily technical workflow in the future?",
+    "hashtags": [
+      "CAD",
+      "Engineering",
+      "ArtificialIntelligence",
+      "Productivity",
+      "TechNews"
+    ],
+    "headline": "Testing Multimodal CAD Agents"
   }
 ]
