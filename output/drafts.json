@@ -1055,5 +1055,22 @@
       "TechNews"
     ],
     "headline": "Testing Multimodal CAD Agents"
+  },
+  {
+    "story_id": "03c3ec43a027f7f6",
+    "category": "electronics_and_embedded",
+    "source_title": "Can RISC-V MCUs Meet Functional Safety Requirements in Automotive Systems? - www.embedded.com",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa2s1YzgwcEM2bUg0TnZzeGhWVWxGQzFOS0N1cFZzZ2tIMDFpbFU1UTZSaUFCaExmQkptbFYyOFZSNW5WcjdRVk16OUJEQ0p4TW9VaE5sWWh2X3dlYlRUbHVEUlI2MFVyanRMa1N5NjVKemFEczlQN1Y1NkU3dFlJZUgzUGRldXhWUDQ0WkpMdmVlNzNrNFV3aHJSXzBBc25S?oc=5",
+    "created_at": "2026-12-30T15:51:46.608036+05:30",
+    "status": "pending",
+    "image": "post_20261230_155146_03c3ec43a027f7f6.jpg",
+    "caption": "The automotive industry is constantly evolving, leading engineers to explore new architectures for safety-critical applications. Recently, discussions have grown around whether RISC-V microcontrollers can effectively meet strict functional safety requirements in modern vehicles. As open-source instruction set architectures gain traction, understanding their reliability, fault tolerance, and compliance with industry safety standards becomes essential for embedded designers working on next-generation automotive electronic systems. What are your thoughts on adopting open-source hardware for critical vehicle applications?",
+    "hashtags": [
+      "RISCV",
+      "EmbeddedSystems",
+      "AutomotiveElectronics",
+      "FunctionalSafety"
+    ],
+    "headline": "RISC-V in Automotive Safety"
   }
 ]
