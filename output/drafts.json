@@ -1072,5 +1072,23 @@
       "FunctionalSafety"
     ],
     "headline": "RISC-V in Automotive Safety"
+  },
+  {
+    "story_id": "189e11855654a7d1",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "IESS 2027 · India Electronics & Semiconductor Materials Summit · Surat, 10 Feb 2027 - EEHerald",
+    "source_url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VYjFUeUJuaC1Gb3lzaTEzMkRRZW85WDBkSkFhRHBMNnF1YkpzRHQyeFgydmlCUi0xQ2xWX3ZkWEZUQjQ4V1RGSjRyV2FjXzFUcHF3?oc=5",
+    "created_at": "2026-12-31T01:53:27.453985+05:30",
+    "status": "pending",
+    "image": "post_20261231_015327_189e11855654a7d1.jpg",
+    "caption": "Behind every advanced microchip and electronic component lies a careful selection of specialized semiconductor materials. Events like the upcoming India Electronics & Semiconductor Materials Summit highlight how critical material science is to the hardware industry, from raw substrates to final circuit integration. Understanding these foundational elements helps engineers anticipate where electronic design and manufacturing are heading next. What semiconductor material do you think plays the most crucial role in modern PCB design?",
+    "hashtags": [
+      "ElectronicsRD",
+      "Semiconductors",
+      "MaterialScience",
+      "PCBDesign",
+      "HardwareEngineering"
+    ],
+    "headline": "Semiconductor Materials Focus"
   }
 ]
