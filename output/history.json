@@ -1176,5 +1176,23 @@
       "Innovation"
     ],
     "headline": "Tech Trends Shaping Our Future"
+  },
+  {
+    "story_id": "bc7ac14d2d2709e4",
+    "category": "engineering_facts_and_pcb",
+    "source_title": "ESA's new dimension in printed circuit design - ESA",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM3ZQZWNGaFVwSTlLSGx0NC1kQTlZbW8wN3F6M2VaaTNEdnlOUEhTN056Q2w2UHlCb1lZWF9JRGt3WGY4dy1fcTRtY1dfcy00eHp6aUJuQVN0dkJ2OUNKTlloWlNMMkxOSDNHYmE2OUNrNlZ1LXlnY2U3NWF1NHVkdnVJRQ?oc=5",
+    "created_at": "2027-01-02T19:37:43.491500+05:30",
+    "status": "draft",
+    "image": "post_20270102_193743_bc7ac14d2d2709e4.jpg",
+    "caption": "Printed circuit board design continues to evolve as aerospace and high-reliability engineering demand more from traditional hardware. Recent developments from the European Space Agency showcase a fresh dimension in how circuits are conceived and structured, opening up intriguing possibilities for complex electronics. While standard layouts have served the industry for decades, pushing boundaries in circuit geometry and reliability is critical for modern applications. How might these advanced structural concepts change the way engineers approach future hardware architecture?",
+    "hashtags": [
+      "ElectronicsRD",
+      "PCBDesign",
+      "Engineering",
+      "ESA",
+      "CircuitDesign"
+    ],
+    "headline": "ESA's New PCB Design Dimension"
   }
 ]
